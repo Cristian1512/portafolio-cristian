@@ -78,6 +78,9 @@ const PROYECTOS = [
       { src: "assets/img/proyectos/dps-plaza-mercado-2.png", label: null },
       { src: "assets/img/proyectos/dps-plaza-mercado-3.png", label: null },
       { src: "assets/img/proyectos/dps-plaza-mercado-4.png", label: null },
+      { src: "assets/img/proyectos/dps-plaza-mercado-5.webp", label: null },
+      { src: "assets/img/proyectos/dps-plaza-mercado-6.webp", label: null },
+      { src: "assets/img/proyectos/dps-plaza-mercado-7.webp", label: null },
     ],
   },
   {
@@ -181,6 +184,10 @@ const PROYECTOS = [
     imgs: [
       { src: "assets/img/proyectos/bodega-industrial.png", label: null },
       { src: "assets/img/proyectos/bodega-industrial-2.png", label: null },
+      { src: "assets/img/proyectos/bodega-industrial-3.webp", label: null },
+      { src: "assets/img/proyectos/bodega-industrial-4.webp", label: null },
+      { src: "assets/img/proyectos/bodega-industrial-5.webp", label: null },
+      { src: "assets/img/proyectos/bodega-industrial-6.webp", label: null },
     ],
   },
   {
@@ -199,6 +206,9 @@ const PROYECTOS = [
       { src: "assets/img/proyectos/dps-placas-huella.png", label: null },
       { src: "assets/img/proyectos/dps-placas-huella-2.png", label: null },
       { src: "assets/img/proyectos/dps-placas-huella-3.png", label: null },
+      { src: "assets/img/proyectos/dps-placas-huella-4.webp", label: null },
+      { src: "assets/img/proyectos/dps-placas-huella-5.webp", label: null },
+      { src: "assets/img/proyectos/dps-placas-huella-6.webp", label: null },
     ],
   },
   {
