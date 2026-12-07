@@ -116,6 +116,9 @@ const PROYECTOS = [
     imgs: [
       { src: "assets/img/proyectos/contraloria-manizales-interventoria.png", label: "Obra construida" },
       { src: "assets/img/proyectos/contraloria-manizales.png", label: "Modelo BIM" },
+      { src: "assets/img/proyectos/contraloria-manizales-2.webp", label: null },
+      { src: "assets/img/proyectos/contraloria-manizales-3.webp", label: null },
+      { src: "assets/img/proyectos/contraloria-manizales-4.webp", label: null },
     ],
   },
   {
