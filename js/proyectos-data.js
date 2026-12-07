@@ -167,6 +167,11 @@ const PROYECTOS = [
     imgs: [
       { src: "assets/img/proyectos/dps-centro-comunitario.png", label: null },
       { src: "assets/img/proyectos/dps-centro-comunitario-2.png", label: null },
+      { src: "assets/img/proyectos/dps-centro-comunitario-3.webp", label: null },
+      { src: "assets/img/proyectos/dps-centro-comunitario-4.webp", label: null },
+      { src: "assets/img/proyectos/dps-centro-comunitario-5.webp", label: null },
+      { src: "assets/img/proyectos/dps-centro-comunitario-6.webp", label: null },
+      { src: "assets/img/proyectos/dps-centro-comunitario-7.webp", label: null },
     ],
   },
   {
