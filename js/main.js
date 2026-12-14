@@ -121,8 +121,13 @@ function renderProjects(proyectos) {
     const img = project.imgs[idx];
     card.querySelector(".media-bg").src = img.src;
     card.querySelector(".media-fg").src = img.src;
-    card.querySelector(".media-fg").alt = img.label ? `${project.titulo} — ${img.label}` : project.titulo;
-    card.querySelectorAll(".media-switch-btn").forEach((b) => b.classList.toggle("active", b === btn));
+    card.querySelector(".media-fg").alt = imgAlt(project, img);
+    // Botón de grupo (etiqueta) o punto: se marca activo el grupo de la
+    // imagen y, dentro de él, el punto correspondiente.
+    const group = btn.dataset.group;
+    card.querySelectorAll(".media-switch-tab").forEach((b) => b.classList.toggle("active", b.dataset.group === group));
+    card.querySelectorAll(".media-switch-dots").forEach((d) => (d.hidden = d.dataset.group !== group));
+    card.querySelectorAll(".media-switch-btn-dot").forEach((b) => b.classList.toggle("active", Number(b.dataset.idx) === idx));
   });
 
   // Filtro por tipo de edificación (se construye a partir de las categorías presentes en los datos)
@@ -185,7 +190,7 @@ function projectCardHTML(p) {
 
   const media = images.length
     ? `<img class="media-bg" src="${images[0].src}" alt="" aria-hidden="true" loading="lazy">
-       <img class="media-fg" src="${images[0].src}" alt="${p.titulo}" loading="lazy">
+       <img class="media-fg" src="${images[0].src}" alt="${imgAlt(p, images[0])}" loading="lazy">
        ${images.length > 1 ? mediaSwitchHTML(images) : ""}`
     : `<div class="project-placeholder">
          ${blueprintIconSVG()}
@@ -218,17 +223,54 @@ function projectCardHTML(p) {
   `;
 }
 
+// Texto alternativo de una imagen: usa "alt" si la imagen lo trae
+// (descripción específica), si no el título del proyecto + etiqueta.
+function imgAlt(p, img) {
+  const base = img.alt ? `${p.titulo} — ${img.alt}` : p.titulo;
+  return !img.alt && img.label ? `${base} — ${img.label}` : base;
+}
+
+// Agrupa las vistas: cada imagen con etiqueta ("Modelo BIM", "Obra
+// construida"…) abre un grupo, y las imágenes sin etiqueta que la siguen
+// pertenecen a ese grupo. Las etiquetas se muestran como pestañas y las
+// vistas del grupo activo como puntos. Si ninguna imagen tiene etiqueta,
+// todo es un solo grupo sin pestaña (solo puntos).
+function groupImages(images) {
+  const groups = [];
+  images.forEach((img, i) => {
+    if (img.label || !groups.length) groups.push({ label: img.label || null, items: [] });
+    groups[groups.length - 1].items.push(i);
+  });
+  return groups;
+}
+
 function mediaSwitchHTML(images) {
+  const groups = groupImages(images);
+  const tabs = groups
+    .filter((g) => g.label)
+    .map(
+      (g, gi) =>
+        `<button class="media-switch-btn media-switch-tab${gi === 0 ? " active" : ""}" data-idx="${g.items[0]}" data-group="${groups.indexOf(g)}">${g.label}</button>`
+    )
+    .join("");
+  const dots = groups
+    .map((g, gi) =>
+      g.items.length > 1
+        ? `<div class="media-switch-dots" data-group="${gi}"${gi === 0 ? "" : " hidden"}>
+            ${g.items
+              .map(
+                (i, k) =>
+                  `<button class="media-switch-btn media-switch-btn-dot${k === 0 ? " active" : ""}" data-idx="${i}" data-group="${gi}" aria-label="${images[i].alt || `Vista ${k + 1}`}"></button>`
+              )
+              .join("")}
+          </div>`
+        : ""
+    )
+    .join("");
   return `
     <div class="media-switch">
-      ${images
-        .map(
-          (img, i) =>
-            img.label
-              ? `<button class="media-switch-btn${i === 0 ? " active" : ""}" data-idx="${i}">${img.label}</button>`
-              : `<button class="media-switch-btn media-switch-btn-dot${i === 0 ? " active" : ""}" data-idx="${i}" aria-label="Vista ${i + 1}"></button>`
-        )
-        .join("")}
+      ${tabs}
+      ${dots}
     </div>
   `;
 }

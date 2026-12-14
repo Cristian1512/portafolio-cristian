@@ -99,6 +99,10 @@ const PROYECTOS = [
       { src: "assets/img/proyectos/dps-pavimentos.png", label: null },
       { src: "assets/img/proyectos/dps-pavimentos-2.png", label: null },
       { src: "assets/img/proyectos/dps-pavimentos-3.png", label: null },
+      { src: "assets/img/proyectos/dps-pavimentos-4.webp", label: null, alt: "Vía en pavimento flexible con curva, línea central amarilla, bordillo y señal de curva peligrosa, Santa Rosa (Risaralda)" },
+      { src: "assets/img/proyectos/dps-pavimentos-5.webp", label: null, alt: "Curva en pavimento flexible con demarcación amarilla y blanca entre montañas, Santa Rosa (Risaralda)" },
+      { src: "assets/img/proyectos/dps-pavimentos-6.webp", label: null, alt: "Borde de vía en pavimento flexible con bordillo de concreto y línea blanca junto a potrero, Santa Rosa (Risaralda)" },
+      { src: "assets/img/proyectos/dps-pavimentos-7.webp", label: null, alt: "Escaleras de concreto con muros laterales entre vegetación, obra complementaria del proyecto vial" },
     ],
   },
   {
@@ -115,10 +119,19 @@ const PROYECTOS = [
       "Coordinación BIM y ajuste del modelo As-Built de la sede administrativa.",
     imgs: [
       { src: "assets/img/proyectos/contraloria-manizales-interventoria.png", label: "Obra construida" },
+      { src: "assets/img/proyectos/contraloria-manizales-8.webp", label: null, alt: "Fachada construida de la Contraloría de Manizales con el logo institucional, vista desde la calle" },
+      { src: "assets/img/proyectos/contraloria-manizales-9.webp", label: null, alt: "Vista aérea del edificio construido de la Contraloría entre el tejido urbano de Manizales" },
+      { src: "assets/img/proyectos/contraloria-manizales-10.webp", label: null, alt: "Interior terminado de la Contraloría: circulación con divisiones de vidrio y zona de cafetería" },
+      { src: "assets/img/proyectos/contraloria-manizales-11.webp", label: null, alt: "Instalaciones MEP en obra: ductos de ventilación, tuberías contra incendio y redes bajo losa" },
+      { src: "assets/img/proyectos/contraloria-manizales-12.webp", label: null, alt: "Montante de la red contra incendio con válvulas instalada en el sótano de la Contraloría" },
+      { src: "assets/img/proyectos/contraloria-manizales-13.webp", label: null, alt: "Ducto técnico con tubería contra incendio y canalizaciones eléctricas en obra" },
       { src: "assets/img/proyectos/contraloria-manizales.png", label: "Modelo BIM" },
       { src: "assets/img/proyectos/contraloria-manizales-2.webp", label: null },
       { src: "assets/img/proyectos/contraloria-manizales-3.webp", label: null },
       { src: "assets/img/proyectos/contraloria-manizales-4.webp", label: null },
+      { src: "assets/img/proyectos/contraloria-manizales-5.webp", label: null, alt: "Modelo BIM de la fachada principal de la Contraloría con logo institucional y acceso escalonado" },
+      { src: "assets/img/proyectos/contraloria-manizales-6.webp", label: null, alt: "Modelo BIM de la fachada lateral acristalada de las oficinas de la Contraloría" },
+      { src: "assets/img/proyectos/contraloria-manizales-7.webp", label: null, alt: "Vista axonométrica del modelo BIM MEP con redes hidrosanitarias, eléctricas y contra incendio" },
     ],
   },
   {
@@ -283,7 +296,15 @@ const PROYECTOS = [
     rol: "Coordinador de Obra (tiempo completo)",
     descripcion:
       "• Coordinación de obra, implementación BEP-BIM, revisión de diseños y presupuestos.<br>• Gestión de licencias urbanísticas y procesos licitatorios; reconstrucción de 17 viviendas (1.714 m²).",
-    img: "assets/img/proyectos/obras-varias-mpmz.png",
+    imgs: [
+      { src: "assets/img/proyectos/obras-varias-mpmz.png", label: null, alt: "Vista aérea de las viviendas reconstruidas de La Carola sobre el muro de contención" },
+      { src: "assets/img/proyectos/obras-posteriores-mpmz-5.webp", label: null, alt: "Viviendas reconstruidas terminadas sobre la ladera, con Manizales y las montañas al fondo" },
+      { src: "assets/img/proyectos/obras-posteriores-mpmz-6.webp", label: null, alt: "Fachadas terminadas de las viviendas reconstruidas sobre la vía, con baranda amarilla" },
+      { src: "assets/img/proyectos/obras-posteriores-mpmz-7.webp", label: null, alt: "Vista aérea del barrio en ladera junto a una planta con tanques circulares" },
+      { src: "assets/img/proyectos/obras-posteriores-mpmz-2.webp", label: null, alt: "Vista aérea de la excavación y cimentación de las viviendas entre los tejados del barrio" },
+      { src: "assets/img/proyectos/obras-posteriores-mpmz-3.webp", label: null, alt: "Estructura de las viviendas en construcción sobre la ladera, junto al muro de contención" },
+      { src: "assets/img/proyectos/obras-posteriores-mpmz-4.webp", label: null, alt: "Avance de obra: fachadas de las viviendas en construcción frente al muro de contención" },
+    ],
   },
   {
     id: "obras-varias-gerencia-mp",
