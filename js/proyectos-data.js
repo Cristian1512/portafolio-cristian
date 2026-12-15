@@ -318,7 +318,19 @@ const PROYECTOS = [
     rol: "Coordinador de Obra (tiempo completo)",
     descripcion:
       "Adecuación Registraduría (302 m²); nivel 1 de los edificios D y E del Centro Comercial Mallplaza (2.609 m²); licitación puente peatonal (226 m², sin construir); punto fijo de conexión entre pisos 3 y 4 del edificio C (24 m²); reconstrucción Carrera 11A (324 m²).",
-    img: "assets/img/proyectos/obras-varias-gerencia-mp.png",
+    imgs: [
+      { src: "assets/img/proyectos/obras-varias-gerencia-mp.png", label: null, alt: "Collage de obras terminadas: pasillos del centro comercial, escalera, oficina y vía" },
+      { src: "assets/img/proyectos/obras-varias-gerencia-mp-2.webp", label: null, alt: "Pasillo terminado del C.C. Mallplaza Manizales con cielo circular iluminado, señalización de baños y gráficas comerciales" },
+      { src: "assets/img/proyectos/obras-varias-gerencia-mp-3.webp", label: null, alt: "Corredor comercial terminado con piso brillante, jardinera y gráficas murales" },
+      { src: "assets/img/proyectos/obras-varias-gerencia-mp-4.webp", label: null, alt: "Baño público terminado con mesones de lavamanos, espejos enchapados en madera y cielo con luminarias" },
+      { src: "assets/img/proyectos/obras-varias-gerencia-mp-5.webp", label: null, alt: "Pasillo de servicio terminado con luminarias LED, cielo abierto en negro y red contra incendio a la vista" },
+      { src: "assets/img/proyectos/obras-varias-gerencia-mp-6.webp", label: null, alt: "Sala de espera con ventanilla de atención y puertas de madera, obra de adecuación terminada" },
+      { src: "assets/img/proyectos/obras-varias-gerencia-mp-7.webp", label: null, alt: "Escalera terminada con baranda metálica, muro verde y ventana" },
+      { src: "assets/img/proyectos/obras-varias-gerencia-mp-8.webp", label: null, alt: "Escalera terminada vista desde arriba, con muro verde y baranda metálica" },
+      { src: "assets/img/proyectos/obras-varias-gerencia-mp-9.webp", label: null, alt: "Obra interior en proceso: estructura de concreto a la vista, bandejas portacables y tubería contra incendio" },
+      { src: "assets/img/proyectos/obras-varias-gerencia-mp-10.webp", label: null, alt: "Obreros en andamios durante la adecuación de un gran espacio comercial" },
+      { src: "assets/img/proyectos/obras-varias-gerencia-mp-11.webp", label: null, alt: "Instalación de redes y tubería contra incendio bajo losa, con andamios y personal en obra" },
+    ],
   },
   {
     id: "conjunto-cerezo",
