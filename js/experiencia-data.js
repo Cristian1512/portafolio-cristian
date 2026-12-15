@@ -26,7 +26,7 @@ const EXPERIENCIA = [
   {
     categoria: "bim",
     anio: "2026 – Actual",
-    rol: "Profesional de apoyo VDC/BIM (remoto e híbrido ocasional)",
+    rol: "Asesor VDC/BIM (remoto e híbrido ocasional)",
     empresa: "Consorcio Alianza CCB",
     lugar: "Bogotá D.C. (remoto e híbrido ocasional)",
     descripcion:

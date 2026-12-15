@@ -33,7 +33,7 @@ const PROYECTOS = [
     anio: "2026 – Actual",
     area: "44.000 m²",
     lod: "LOD 350",
-    rol: "Profesional de apoyo VDC/BIM (remoto e híbrido ocasional)",
+    rol: "Asesor VDC/BIM (remoto e híbrido ocasional)",
     descripcion:
       "Coordinación BIM del Campus de Ciencia, Tecnología e Innovación de Bogotá – Región (CTIB), Fase 1A.",
     imgs: [
