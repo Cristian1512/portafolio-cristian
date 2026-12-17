@@ -361,7 +361,13 @@ const PROYECTOS = [
     rol: "Diseño Arquitectónico",
     descripcion:
       "Diseño arquitectónico de una vivienda de 4 plantas en el municipio de Filadelfia.",
-    img: "assets/img/proyectos/vivienda-filadelfia.png",
+    imgs: [
+      { src: "assets/img/proyectos/vivienda-filadelfia-1.webp", label: null, alt: "Render de la fachada frontal de la vivienda de 4 plantas al anochecer, Filadelfia, Caldas" },
+      { src: "assets/img/proyectos/vivienda-filadelfia-2.webp", label: null, alt: "Perspectiva exterior de la vivienda de 4 plantas desde la calle, Filadelfia, Caldas" },
+      { src: "assets/img/proyectos/vivienda-filadelfia-3.webp", label: null, alt: "Vista aérea de la vivienda con la cubierta y los balcones de fachada" },
+      { src: "assets/img/proyectos/vivienda-filadelfia-4.webp", label: null, alt: "Render interior de la sala, el comedor y la cocina de la vivienda" },
+      { src: "assets/img/proyectos/vivienda-filadelfia-5.webp", label: null, alt: "Render de las escaleras interiores con barandas metálicas" },
+    ],
   },
   {
     id: "peaje-la-gomez",
