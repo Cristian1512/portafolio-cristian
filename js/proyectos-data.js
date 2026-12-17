@@ -166,6 +166,9 @@ const PROYECTOS = [
       { src: "assets/img/proyectos/caballerizas-pereira-1.jpeg", label: null },
       { src: "assets/img/proyectos/caballerizas-pereira-2.jpeg", label: null },
       { src: "assets/img/proyectos/caballerizas-pereira-3.jpeg", label: null },
+      { src: "assets/img/proyectos/caballerizas-pereira-4.webp", label: null, alt: "Render del pabellón cubierto con las caballerizas al fondo, Cerritos, Pereira" },
+      { src: "assets/img/proyectos/caballerizas-pereira-5.webp", label: null, alt: "Render del eje de acceso hacia los pabellones de las caballerizas, Cerritos, Pereira" },
+      { src: "assets/img/proyectos/caballerizas-pereira-6.webp", label: null, alt: "Panorámica del conjunto de caballerizas y pabellón entre zonas verdes, Cerritos, Pereira" },
     ],
   },
   {
