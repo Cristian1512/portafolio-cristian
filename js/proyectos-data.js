@@ -572,7 +572,11 @@ const PROYECTOS = [
     rol: "Diseño arquitectónico y renderizado",
     descripcion:
       "Diseño arquitectónico y renderizado de una vivienda de dos niveles para el municipio de Agua de Dios, Cundinamarca.",
-    img: "assets/img/proyectos/vivienda-agua-de-dios-los-lagos.png",
+    imgs: [
+      { src: "assets/img/proyectos/vivienda-agua-de-dios-los-lagos.png", label: null },
+      { src: "assets/img/proyectos/vivienda-agua-de-dios-los-lagos-2.webp", label: null, alt: "Planta arquitectónica amoblada en 3D con jardín central de la vivienda, Agua de Dios, Cundinamarca" },
+      { src: "assets/img/proyectos/vivienda-agua-de-dios-los-lagos-3.webp", label: null, alt: "Planta isométrica amoblada de la vivienda con alcobas, comedor y jardín interior" },
+    ],
   },
   {
     id: "multifamiliar-el-sol",
