@@ -558,7 +558,14 @@ const PROYECTOS = [
     rol: "Director de Obra (tiempo completo)",
     descripcion:
       "Coordinación de la construcción de una estación de servicio de combustibles, incluyendo diseño arquitectónico, especificaciones técnicas, presupuesto y gestión documental.",
-    img: "assets/img/proyectos/eds-energy.png",
+    imgs: [
+      { src: "assets/img/proyectos/eds-energy.png", label: null },
+      { src: "assets/img/proyectos/eds-energy-2.webp", label: null, alt: "Vista general de la estación de servicio en etapa final de construcción, con la marquesina de surtidores y el edificio al fondo, Quibdó, Chocó" },
+      { src: "assets/img/proyectos/eds-energy-3.webp", label: null, alt: "Fachada del edificio de la estación de servicio en construcción, con ventanería y acabados en proceso" },
+      { src: "assets/img/proyectos/eds-energy-4.webp", label: null, alt: "Patio de la estación de servicio en construcción con el edificio de servicios al fondo" },
+      { src: "assets/img/proyectos/eds-energy-5.webp", label: null, alt: "Instalación de tanques de combustible rojos en excavación con grúas, durante la obra" },
+      { src: "assets/img/proyectos/eds-energy-6.webp", label: null, alt: "Tanque de combustible rojo instalado en excavación con geomembrana" },
+    ],
   },
   {
     id: "vivienda-agua-de-dios-los-lagos",
